@@ -1,0 +1,7 @@
+{
+  "bedroom light":     "light.bedroom",
+  "living room light": "light.living_room",
+  "living room fan":   "fan.living_room",
+  "tv":                "switch.tv",
+  "ac":                "climate.ac"
+}

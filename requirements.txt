@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+websockets
+python-dotenv
+pydantic-settings
+httpx
+requests
+beautifulsoup4
+
+# LLM providers (install what you use)
+openai
+anthropic
+ollama
+
+# Skills (optional)
+google-auth
+google-auth-oauthlib
+google-api-python-client
+gspread
+twilio
